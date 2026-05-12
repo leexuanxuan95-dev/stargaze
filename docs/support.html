@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stargaze · Support</title>
+    <meta name="description" content="Get help with Stargaze: contact, common questions, subscription management.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <span class="mark">★</span>
+    <a class="name" href="./">Stargaze</a>
+    <nav>
+        <a href="privacy.html">Privacy</a>
+        <a href="eula.html">Terms</a>
+        <a href="support.html">Support</a>
+    </nav>
+</header>
+<main>
+    <h1>Support</h1>
+    <p class="lead">We're a small independent team. Email is the fastest way to reach us; we usually respond within 48 hours.</p>
+
+    <div class="card">
+        <h3>Contact</h3>
+        <p><a href="mailto:jasperabundant@gmail.com?subject=Stargaze%20support">jasperabundant@gmail.com</a></p>
+        <p class="muted">When emailing, please include your iPhone model and iOS version. If you're reporting a bug, a screen recording (Settings → Control Center → Screen Recording) helps us reproduce it quickly.</p>
+    </div>
+
+    <h2>Frequently asked</h2>
+
+    <h3>The AR overlay isn't aligned with the real sky.</h3>
+    <p>Stargaze uses your iPhone's compass. Modern compasses can drift in cars, near magnets, or after a low-battery shutdown. Calibrate by holding your phone vertically and slowly drawing a figure-8 in the air a few times. Open Stargaze again — alignment should snap into place. Keep the phone away from large metal objects while observing.</p>
+
+    <h3>I don't see any stars even though it's clear out.</h3>
+    <p>Make sure you've granted location permission (Settings → Stargaze → Location → While Using). Without it, Stargaze defaults to San Francisco, which won't match your sky. If your camera permission is off, you'll see the constellation lines on a black background instead of overlaid on the live camera feed.</p>
+
+    <h3>How do I cancel my subscription?</h3>
+    <p>Open the iOS <strong>Settings</strong> app → tap your name at the top → <strong>Subscriptions</strong> → tap Stargaze → <strong>Cancel Subscription</strong>. You'll continue to have Pro / Pro+ access through the end of the current billing period. Apple, not us, handles all subscription billing.</p>
+
+    <h3>How do I restore a purchase on a new device?</h3>
+    <p>Sign in with the same Apple ID you used to purchase, open Stargaze, go to <strong>Settings → Restore purchases</strong>. You can also restore from any paywall card.</p>
+
+    <h3>How accurate is the astronomy?</h3>
+    <p>For planet positions we use NASA JPL low-precision Keplerian elements (accurate to a few arc-minutes in the current epoch). The Sun is computed from Meeus chapter 25 to ≈0.01°. The Moon uses Schlyter's simplified ELP-2000 (≈2 arc-minutes). Stars are from the Yale Bright Star Catalog. Refraction near the horizon uses Bennett's formula. This is more than sufficient for visual identification; not professional astrometry.</p>
+
+    <h3>Will the ISS pass times be accurate?</h3>
+    <p>Predictions use the bundled orbital elements, refreshed weekly from <a href="https://celestrak.org">celestrak.org</a>. Pass times are typically accurate to within a minute. Brightness varies with sun angle and observer location.</p>
+
+    <h3>Why no Android version?</h3>
+    <p>Stargaze is built natively for iOS using Apple's ARKit, RealityKit, WeatherKit, and StoreKit frameworks. Re-implementing it on Android would mean a different app — we'd rather do one platform very well.</p>
+
+    <h3>Is my data private?</h3>
+    <p>Yes — see the <a href="privacy.html">Privacy Policy</a>. We collect nothing. No analytics SDKs, no tracking, no accounts. Your location and observation log live only on your device (and, if you opt in to Pro+ sync, in your private iCloud).</p>
+
+    <h2>Status</h2>
+    <p>Stargaze is currently <strong>in submission for App Store review</strong>. We'll add a "What's new" log here once v1.0 ships.</p>
+</main>
+<footer>
+    <p>© 2026 Atrium · <a href="./">Home</a> · <a href="privacy.html">Privacy</a> · <a href="eula.html">Terms / EULA</a></p>
+</footer>
+</body>
+</html>
