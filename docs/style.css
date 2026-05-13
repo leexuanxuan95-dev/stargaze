@@ -132,3 +132,5 @@ footer a { color: var(--secondary); }
     h1 { font-size: 30px; }
     .lead { font-size: 17px; }
 }
+
+img.mark { background: transparent; padding: 0; border-radius: 8px; object-fit: cover; }
